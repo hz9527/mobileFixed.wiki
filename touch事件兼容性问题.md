@@ -7,7 +7,7 @@
   1. 意味着你可能在touchstart保存了e.target然后在move过程中去对比某些值，但是发现两者一直相同。
 
 #### 解决方案
-1.touchmove不连续触发
-在touchmove中执行e.preventDefault()就可以连续触发了，但这可能意味着你得自己写一个move方法了
-2.低版本ios target自动更新问题
-使用闭包或直接存你需要的数据如clientX clientY
+1.touchmove不连续触发  
+在touchmove中执行e.preventDefault()就可以连续触发了，但这可能意味着你得自己写一个move方法了  
+2.低版本ios target自动更新问题  
+使用闭包或直接存你需要的数据如clientX clientY  
